@@ -1,0 +1,196 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+ 
+nav {
+    background: #000;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 16px 20px;
+    gap: 12px;
+}
+ 
+#kategoriak { display: flex; flex: auto; gap: 8px; }
+ 
+.kat-btn {
+    background: none;
+    color: white;
+    border: 1px solid white;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-size: 13px;
+}
+.kat-btn.aktiv { background: white; color: #000; }
+ 
+input {
+    border: 1px solid white;
+    background: none;
+    color: white;
+    padding: 6px 10px;
+    font-size: 13px;
+    outline: none;
+}
+input::placeholder { color: rgba(255,255,255,0.4); }
+ 
+#kosar-btn {
+    position: relative;
+    background: none;
+    border: 1px solid white;
+    color: white;
+    font-size: 18px;
+    padding: 6px 14px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+ 
+.kosar-db {
+    position: absolute;
+    top: -8px; right: -8px;
+    background: white;
+    color: #000;
+    font-size: 10px;
+    font-weight: bold;
+    border-radius: 50%;
+    width: 18px; height: 18px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+ 
+#kosar-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.3);
+    z-index: 200;
+}
+#kosar-overlay.nyitva { display: block; }
+ 
+#kosar-panel {
+    position: fixed;
+    top: 0; right: -380px;
+    width: 340px;
+    height: 100vh;
+    background: #fff;
+    border-left: 2px solid #000;
+    z-index: 300;
+    display: flex;
+    flex-direction: column;
+    transition: right 0.25s;
+}
+#kosar-panel.nyitva { right: 0; }
+ 
+#kosar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+    border-bottom: 1px solid #000;
+}
+#kosar-header h2 { font-size: 16px; letter-spacing: 0.1em; }
+ 
+#kosar-zar {
+    background: none;
+    border: 1px solid #000;
+    width: 28px; height: 28px;
+    cursor: pointer;
+    font-size: 14px;
+}
+ 
+#kosar-lista {
+    flex: 1;
+    overflow-y: auto;
+    padding: 12px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+ 
+.kosar-ures { color: #888; font-size: 13px; margin-top: 40px; text-align: center; }
+ 
+.kosar-item {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+.kosar-item img {
+    width: 48px; height: 48px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+.kosar-item img:hover { transform: none; }
+.kosar-item-nev { font-size: 12px; color: #222; }
+.kosar-item-ar { font-size: 13px; font-weight: bold; margin-top: 2px; }
+.kosar-item-db-ctrl { display: flex; align-items: center; gap: 6px; margin-top: 4px; }
+.db-btn {
+    width: 22px; height: 22px;
+    border: 1px solid #000;
+    background: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+.kosar-item-db-ctrl span { font-size: 12px; min-width: 20px; text-align: center; }
+ 
+#kosar-footer {
+    border-top: 1px solid #000;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#kosar-osszeg { font-size: 14px; }
+ 
+#rendeles-btn {
+    width: 100%;
+    padding: 10px;
+    background: #000;
+    color: white;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+    letter-spacing: 0.05em;
+}
+ 
+#container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin: 30px;
+}
+ 
+.card {
+    width: 300px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px grey;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+    background: white;
+}
+.card img {
+    height: 180px; width: auto; max-width: 80%; object-fit: contain; margin: 0 auto; 
+}
+.card img:hover {
+    transform: scale(1.1); 
+    }
+.card p {
+    flex-grow: 1; display: flex; align-items: center; justify-content: center; font-size: 14px; 
+}
+.card h5 {
+    font-size: 16px; 
+}
+.card button {
+    padding: 10px 24px; background: #111; color: white; border: none; border-radius: 20px; font-size: 14px; font-weight: bold; cursor: pointer; 
+}
+.card button:hover {
+    background: #333; 
+}
+ 
+footer {
+    background: #222; color: #aaa; text-align: center; padding: 16px; font-size: 0.82rem; margin-top: auto; 
+}

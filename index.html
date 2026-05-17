@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webshop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h1>Webshop</h1>
+    <div id="kategoriak"></div>
+    <input type="text" id="search" placeholder="Keresés...">
+    <button id="kosar-btn" onclick="toggleKosar()">
+        🛒
+        <span id="kosar-db" class="kosar-db">0</span>
+    </button>
+</nav>
+
+<div id="kosar-overlay" onclick="toggleKosar()"></div>
+
+<div id="kosar-panel">
+    <div id="kosar-header">
+        <h2>Kosár</h2>
+        <button id="kosar-zar" onclick="toggleKosar()">✕</button>
+    </div>
+    <div id="kosar-lista"></div>
+    <div id="kosar-footer">
+        <div id="kosar-osszeg">Összesen: <strong>0.00 $</strong></div>
+        <button id="rendeles-btn">Megrendelés</button>
+    </div>
+</div>
+
+<main id="container"></main>
+
+<footer>
+    <p>Készítette: Bencze Márk &nbsp;|&nbsp; &copy; Minden jog fenntartva</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
